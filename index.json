@@ -1,0 +1,305 @@
+{
+  "format": "javis-pack-index",
+  "format_version": 1,
+  "updated": "2026-12-01",
+  "store": {
+    "name": "Kho cài đặt Javis của Tony",
+    "url": "https://github.com/tonytran110396/javis-store"
+  },
+  "packs": [
+    {
+      "id": "javis.facebook-pages",
+      "kind": "tool",
+      "name": {
+        "vi": "Facebook Trang (tự tạo app - Graph API)"
+      },
+      "description": {
+        "vi": "Quản lý Trang/Fanpage Facebook của bạn qua Graph API chính chủ: xem danh sách Trang, đọc bài và bình luận (chỉ đọc), đăng bài chữ, ẢNH, ALBUM nhiều ảnh, VIDEO, SỬA bài đã đăng và trả lời bình luận (toàn quyền). Bạn tạo 1 Facebook App (dùng lại app đang có cho Meta Ads cũng được), dán App ID + App Secret. Đăng và sửa bài là hành động THẬT nên chỉ chạy ở mức Toàn quyền, không tự làm lén."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-facebook-pages-1.0.0.zip",
+        "sha256": "4d30f0df2f0e57768d010d96eb24b8a04bb032040bf91b2b9f69754df94a36b5",
+        "size": 18960
+      }
+    },
+    {
+      "id": "javis.gate",
+      "kind": "tool",
+      "name": {
+        "vi": "Javis Gate",
+        "en": "Javis Gate"
+      },
+      "description": {
+        "vi": "Cổng cho ChatGPT, Claude và AI khác làm việc cùng Javis. AI đó đọc hội thoại của Javis, tư vấn cho bạn, và khi bạn đồng ý thì nhắn thẳng vào khung chat để Javis làm tiếp. Bạn xem được tiến độ, Javis nhớ lại cho lần sau. Cần Javis 0.440.0 trở lên, mật khẩu quản trị và tên miền https.",
+        "en": "A gate for ChatGPT, Claude and other AIs to work with Javis. The AI reads your Javis chats, advises you, and once you agree posts straight into the chat so Javis carries on. You watch the progress, Javis remembers it next time. Needs Javis 0.440.0 or newer, an admin password and an https domain."
+      },
+      "version": "2.1.0",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-gate-2.1.0.zip",
+        "sha256": "8e71cc4d8507e3c492303d1dac42cd876c838221dba2871f5d85354b7a452d3e",
+        "size": 28495
+      }
+    },
+    {
+      "id": "javis.github",
+      "kind": "tool",
+      "name": {
+        "vi": "GitHub"
+      },
+      "description": {
+        "vi": "Làm việc với code trên GitHub qua MCP chính chủ: đọc và sửa file, tạo nhánh, đẩy commit, mở và trộn Pull Request, issue, review, xem và chạy GitHub Actions, đọc log CI, cảnh báo bảo mật. Bật đủ mọi bộ công cụ, dán Personal Access Token là xong."
+      },
+      "version": "1.0.2",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-github-1.0.2.zip",
+        "sha256": "57773c8e3961a3ccc3a9f119d3df490876d1a9e4186e8d040179e23b5b6b50cf",
+        "size": 9515
+      }
+    },
+    {
+      "id": "javis.humanizer",
+      "kind": "tool",
+      "name": {
+        "vi": "Humanizer: Bỏ giọng văn AI",
+        "en": "Humanizer: Remove AI writing tells"
+      },
+      "description": {
+        "vi": "Skill sửa văn bản cho bớt mùi AI: nhận ra và gỡ các dấu hiệu quen thuộc (từ sáo rỗng, câu ba vế, kết luận chung chung) để bài viết đọc như người thật viết. Dùng tốt nhất với nội dung tiếng Anh.",
+        "en": "Edits text so it stops sounding like AI: spots and removes the familiar tells (stock words, rule of three, vague wrap-ups) so the piece reads as written by a person. Works best on English."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-humanizer-1.0.0.zip",
+        "sha256": "eba379757e58f6dd622c73c51ce1b143963134831fdbf3f9be8ef6f7ead3dc57",
+        "size": 28082
+      }
+    },
+    {
+      "id": "javis.hyperframes",
+      "kind": "tool",
+      "name": {
+        "vi": "HyperFrames: Video từ HTML",
+        "en": "HyperFrames: Video from HTML"
+      },
+      "description": {
+        "vi": "Bộ skill của HeyGen để AI làm video bằng HTML: lên ý tưởng, dựng cảnh, hoạt hình, slideshow, lấy thiết kế từ Figma, chuyển dự án Remotion sang, rồi xuất video. Cần Node 22+ và ffmpeg.",
+        "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, migrate Remotion projects, then render. Needs Node 22+ and ffmpeg."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-hyperframes-1.0.0.zip",
+        "sha256": "91b2388da6f974cc77fd4d69b0814e995e63f2e1a7294ff29485f3e99c530976",
+        "size": 2077750
+      }
+    },
+    {
+      "id": "javis.marketingskills",
+      "kind": "tool",
+      "name": {
+        "vi": "Marketing Skills",
+        "en": "Marketing Skills"
+      },
+      "description": {
+        "vi": "52 skill marketing của Corey Haines, repo marketing nhiều sao nhất: viết copy, tối ưu chuyển đổi, SEO và SEO cho AI, quảng cáo, email, định giá, ra mắt sản phẩm, giới thiệu bạn bè, đo lường, chống rời bỏ.",
+        "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention."
+      },
+      "version": "1.0.1",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-marketingskills-1.0.1.zip",
+        "sha256": "d4489068bee8084122e25fe0d5c9072d517e7ef12c2a14f683f46faf0f6c973d",
+        "size": 1691426
+      }
+    },
+    {
+      "id": "javis.mattpocock",
+      "kind": "tool",
+      "name": {
+        "vi": "Matt Pocock: Skill kỹ sư",
+        "en": "Matt Pocock: Engineering skills"
+      },
+      "description": {
+        "vi": "Bộ skill của Matt Pocock: thiết kế codebase, chẩn đoán lỗi, TDD, viết spec và chia ticket, review code, nguyên mẫu nhanh, cùng các skill làm việc như hỏi vặn ý tưởng (grill-me), bàn giao, viết cho AI agent.",
+        "en": "Matt Pocock's skills: codebase design, diagnosing bugs, TDD, writing specs and splitting tickets, code review, quick prototypes, plus working skills such as grill-me, handoffs and writing for agents."
+      },
+      "version": "1.0.2",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-mattpocock-1.0.2.zip",
+        "sha256": "c89d4d17b11629cc2a50e26e93520071ba8ca112dae7d2074abab13823827287",
+        "size": 113505
+      }
+    },
+    {
+      "id": "javis.meta-ads-graph",
+      "kind": "tool",
+      "name": {
+        "vi": "Meta Ads (Facebook & Instagram)"
+      },
+      "description": {
+        "vi": "Xem tài khoản quảng cáo, chiến dịch và hiệu suất Facebook, Instagram bằng app Meta của chính bạn (dán App ID và App Secret). Chỉ đọc: không tạo, không sửa chiến dịch, không tiêu tiền. Một app Meta dùng chung được cho mọi thẻ Meta và kênh Messenger."
+      },
+      "version": "1.0.1",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-meta-ads-graph-1.0.1.zip",
+        "sha256": "858d3328aa939ed664f2f55fd23a7eecf03c28114434b82e1a57478a024188f0",
+        "size": 18652
+      }
+    },
+    {
+      "id": "javis.playwright",
+      "kind": "tool",
+      "name": {
+        "vi": "Playwright",
+        "en": "Playwright"
+      },
+      "description": {
+        "vi": "Điều khiển trình duyệt thật qua Playwright MCP chính chủ của Microsoft: mở trang, đọc cấu trúc trang, tìm phần tử, điền form, bấm nút, chụp màn hình, xuất PDF, quay video, chạy kiểm thử đầu-cuối. Không cần API key. Mặc định chạy hồ sơ TÁCH BIỆT và ẩn cửa sổ.",
+        "en": "Drive a real browser through Microsoft's official Playwright MCP: open pages, read page structure, fill forms, click, screenshot, export PDF, record video, run end-to-end tests. No API key. Defaults to an isolated, headless profile."
+      },
+      "version": "1.0.2",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-playwright-1.0.2.zip",
+        "sha256": "544eb0ae6a1d9b699d04214ae5f14bc2b451344f59ab2c0ad0b26ca37212a467",
+        "size": 21077
+      }
+    },
+    {
+      "id": "javis.remotion",
+      "kind": "tool",
+      "name": {
+        "vi": "Remotion: Làm video bằng code",
+        "en": "Remotion: Videos in code"
+      },
+      "description": {
+        "vi": "Bộ skill chính chủ của Remotion (remotion.dev): tạo dự án video bằng React, hoạt hình, chữ và hiệu ứng, phụ đề, bản đồ, xem trước và xuất video. Theo repo gốc, cập nhật mỗi khi Remotion sửa skill.",
+        "en": "Remotion's official skills (remotion.dev): create React video projects, animation, type and effects, captions, maps, preview and render. Follows the source repo and updates whenever Remotion changes its skills."
+      },
+      "version": "1.0.4",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-remotion-1.0.4.zip",
+        "sha256": "87f4bd4733bb2b8cb23db44b92483bda49bbbfcf6c59d28382dfd997afeafa58",
+        "size": 884550
+      }
+    },
+    {
+      "id": "javis.superpowers",
+      "kind": "tool",
+      "name": {
+        "vi": "Superpowers",
+        "en": "Superpowers"
+      },
+      "description": {
+        "vi": "Bộ skill quy trình làm việc nổi nhất cho dân lập trình (obra/superpowers): brainstorm trước khi code, viết và thực thi plan, TDD, gỡ lỗi có hệ thống, review code hai chiều, git worktree, kiểm chứng trước khi báo xong.",
+        "en": "The most popular workflow skills for developers (obra/superpowers): brainstorm before coding, write and execute plans, TDD, systematic debugging, both sides of code review, git worktrees, verify before claiming done."
+      },
+      "version": "1.0.1",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-superpowers-1.0.1.zip",
+        "sha256": "db5f586fc56c3205f92f9112568e99c5861bc0bb842d19a22904dcaec6a20b5c",
+        "size": 197647
+      }
+    },
+    {
+      "id": "javis.ui-ux-pro-max",
+      "kind": "tool",
+      "name": {
+        "vi": "UI/UX Pro Max: Thiết kế giao diện",
+        "en": "UI/UX Pro Max: Interface design"
+      },
+      "description": {
+        "vi": "Bộ skill thiết kế giao diện nổi nhất: kho phong cách, bảng màu, cặp font và quy tắc UX để AI dựng trang web, landing page, banner, slide và hệ thống thiết kế đẹp ngay lần đầu. Cần Python 3.",
+        "en": "The most popular interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3."
+      },
+      "version": "1.0.0",
+      "author": {
+        "name": "Tony"
+      },
+      "tier": "code",
+      "verified": true,
+      "updated": "2026-12-01",
+      "homepage": "https://github.com/tonytran110396/javis-store",
+      "download": {
+        "url": "https://raw.githubusercontent.com/tonytran110396/javis-store/main/dist/javis-ui-ux-pro-max-1.0.0.zip",
+        "sha256": "96435d7c75acfba14e07494c8ca89f1bebf2e54498946ec3384ea7709b855abc",
+        "size": 3552640
+      }
+    }
+  ]
+}
